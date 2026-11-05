@@ -43,6 +43,9 @@
           <li class="nav-item">
             <a class="nav-link" href="#contacto">Contacto</a>
           </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#comunidad-social">Redes Sociales</a>
+          </li>
         </ul>
       </div>
     </div>
@@ -223,6 +226,84 @@
   </div>
   </section>
 
+  <!-- SECCIÓN REDES SOCIALES - FUNDE HUELLA -->
+  <section id="comunidad-social" class="py-5 bg-white">
+      <div class="container my-5">
+          <!-- Encabezado -->
+          <div class="row text-center mb-5">
+              <div class="col-lg-8 mx-auto">
+                  <span class="badge bg-primary rounded-pill px-3 py-2 text-uppercase mb-2 fw-semibold">
+                    <i class="bi bi-heart-fill me-1"></i> Nuestra Comunidad Funde Huella
+                  </span>
+                  <h2 class="fw-bold text-dark display-5 mb-3">Sigue nuestras huellas en redes</h2>
+                  <p class="lead text-secondary">Descubre el impacto diario, eventos en vivo y la transformación de nuestros jóvenes en tiempo real.</p>
+              </div>
+          </div>
+          <!-- Grid de Contenido Dinámico (Iframes) -->
+          <div class="row g-4 mb-5">
+            <!-- Tarjeta Dinámica 1: Instagram Post -->
+            <div class="col-md-4">
+              <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden social-card bg-light">
+                <div class="card-body p-0 m-0 d-flex justify-content-center">
+                  <!-- CÓDIGO DE INSTAGRAM LIMPIO -->
+                  <blockquote class="instagram-media m-0" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/De14CF-FPgF/" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:0; box-shadow:none; max-width:100%; width:100%; padding:0;">
+                  </blockquote>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Tarjeta Dinámica 2: Facebook Post -->
+            <div class="col-md-4">
+              <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden social-card bg-light">
+                <div class="card-body p-0 m-0 d-flex justify-content-center w-100">
+                  <!-- CÓDIGO DE FACEBOOK CON WIDTH 100% -->
+                  <iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FFundehuellapt%2Fposts%2Fpfbid0beLmHR5cbSBrZAdAA5PKxqj7qFxDz9XkgKqw7iXzctfBBTyLfhwU9HcyFmYnHHKxl&show_text=true&width=auto" width="100%" height="auto" style="border:none;overflow:hidden; min-height: 500px;" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Tarjeta Dinámica 3: Instagram Reel -->
+            <div class="col-md-4">
+              <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden social-card bg-light">
+                <div class="card-body p-0 m-0 d-flex justify-content-center">
+                  <!-- CÓDIGO DEL REEL LIMPIO -->
+                  <blockquote class="instagram-media m-0" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/Dez7-ygSDpm/" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:0; box-shadow:none; max-width:100%; width:100%; padding:0;">
+                  </blockquote>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- SCRIPT OBLIGATORIO DE INSTAGRAM (Solo se pone UNA vez, puede ir justo antes de cerrar el </body>) -->
+          <script async src="//www.instagram.com/embed.js"></script>
+                        
+          <!-- Banner Abrebocas: TikTok -->
+          <div class="row">
+              <div class="col-12">
+                  <div class="p-4 p-md-5 rounded-4 text-white position-relative overflow-hidden shadow-sm" 
+                       style="background: linear-gradient(135deg, #000000 0%, #25F4EE 50%, #FE2C55 100%);">
+                      <div class="row align-items-center position-relative z-1">
+                          <div class="col-lg-8 mb-3 mb-lg-0">
+                              <div class="d-flex align-items-center gap-3 mb-2">
+                                  <i class="bi bi-tiktok display-5"></i>
+                                  <h3 class="fw-bold mb-0">¡También estamos rompiéndola en TikTok!</h3>
+                              </div>
+                              <p class="mb-0 text-white-50 fs-5">
+                                  Mira el detrás de cámaras, trends y todo el contenido dinámico de la fundación.
+                              </p>
+                          </div>
+                          <div class="col-lg-4 text-lg-end">
+                              <a href="https://www.tiktok.com/@funde_huellapb?_r=1&_t=ZS-98uLbSGZtP3" target="_blank" class="btn btn-light btn-lg rounded-pill px-4 fw-bold shadow">
+                                  <i class="bi bi-tiktok text-dark me-2"></i> Seguir en TikTok
+                              </a>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </section>
+
   <!-- Footer y las redes sociales (Facebook, Instagram y Tik Tok)-->
   <footer class="bg-dark text-white text-center py-4">
     <div class="container text-center text-md-start">
@@ -240,6 +321,7 @@
           <p><a href="#nosotros" class="text-white text-decoration-none">Nosotros</a></p>
           <p><a href="#documentos" class="text-white text-decoration-none">Documentos</a></p>
           <p><a href="#contacto" class="text-white text-decoration-none">Contacto</a></p>
+          <p><a href="#comunidad-social" class="text-white text-decoration-none">Redes Sociales</a></p>
         </div>
 
         <!-- Parte 3 Redes Sociales -->
