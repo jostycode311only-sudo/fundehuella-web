@@ -72,73 +72,168 @@
     </div>
   </header>
 
-  <!-- SECCIÓN NOSOTROS -->
-    <section id="nosotros" class="py-5">
-        <div class="container my-5">
-            <!--Qué hacemos y Por qué lo hacemos -->
-            <div class="row text-center mb-5">
-                <div class="col-lg-8 mx-auto">
-                    <h2 class="fw-bold text-primary display-5 mb-3 text-dark">Quiénes Somos</h2>
-                    <p class="lead text-secondary">
-                        Fundación Huella para el Futuro es una entidad privada sin ánimo de lucro, creada en el año 2007. Estamos dedicados a desarrollar programas especiales en pro de los sectores más vulnerables de la población, para promover la construcción de una sociedad más digna y más humana.
-                    </p>
-                </div>
-            </div>
-
-            <div class="row justify-content-center">
-              <img src="img/bg-banner.jpg" alt="Banner Funde Huella" class="img-fluid mb-4 drop-shadow" style="max-height:600px;">
-            </div>
-
-            <!-- Tarjetas de Misión y Visión -->
-            <!-- La clase 'g-4' crea un espacio (gap) uniforme entre las columnas -->
-            <div class="row g-4">
-                <!-- Tarjeta Misión -->
-                <div class="col-md-6">
-                    <div class="card h-100 border-0 shadow-sm bg-light p-4 rounded-4">
-                        <div class="card-body">
-                            <h3 class="fw-bold text-primary text-dark mb-3">
-                              <i class="bi bi-bullseye me-2"></i>Nuestra Misión
-                            </h3>
-                            <p class="card-text text-secondary fs-5">
-                              Promover el desarrollo social de nuestro país por medio de acciones y programas que propicien el mejoramiento de la calidad de vida de las personas más vulnerables, a través de la administración de recursos privados y públicos nacionales e internacionales con quienes trabajamos en alianza.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Tarjeta Visión -->
-                <div class="col-md-6">
-                    <div class="card h-100 border-0 shadow-sm bg-light p-4 rounded-4">
-                        <div class="card-body">
-                            <h3 class="fw-bold text-primary text-dark mb-3">
-                              <i class="bi bi-eye-fill me-2"></i>Nuestra Visión
-                            </h3>
-                            <p class="card-text text-secondary fs-5">
-                              Posicionarnos como una organización líder en el desarrollo de programas y proyectos innovadores y en la promoción de procesos sostenibles con impacto positivo en la comunidad en los que el individuo sea agente de su propio desarrollo y el cambio social que requiere nuestro país.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-          <!-- Tarjeta del PAE -->
-           <div class="row g-4 mt-5">
-                <div class="col-md-12">
-                    <div class="card h-100 border-0 shadow-sm bg-light p-4 rounded-4">
-                        <div class="card-body">
-                            <h3 class="fw-bold text-primary mb-3 text-center text-dark">Programa de Alimentación Escolar (PAE)</h3>
-                            <p class="card-text text-secondary fs-5">
-                              La Fundación Huella para el Futuro, en alianza con la Alcaldía Municipal de Puerto Boyacá, ha implementado el Programa de Alimentación Escolar (PAE) para garantizar que los estudiantes de las instituciones educativas del municipio reciban una alimentación adecuada y nutritiva. Este programa busca mejorar la salud y el rendimiento académico de los niños y jóvenes, contribuyendo así a su desarrollo integral.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+  <!-- SECCIÓN NOSOTROS, PAE Y LABORES SOCIALES -->
+  <section id="nosotros" class="py-5">
+    <div class="container my-5">
+      
+      <!-- Qué hacemos y Por qué lo hacemos -->
+      <div class="row text-center mb-5">
+        <div class="col-lg-8 mx-auto">
+          <span class="badge bg-primary rounded-pill px-3 py-2 text-uppercase mb-2 fw-semibold">Nuestra Esencia</span>
+          <h2 class="fw-bold display-5 mb-3 text-dark">Quiénes Somos</h2>
+          <p class="lead text-secondary">
+            Fundación Huella para el Futuro es una entidad privada sin ánimo de lucro, creada en el año 2007. Estamos dedicados a desarrollar programas especiales en pro de los sectores más vulnerables de la población, para promover la construcción de una sociedad más digna y más humana.
+          </p>
         </div>
-    </section>
+      </div>
 
-<div class="container my-5" id="documentos">
-  <h2 class="text-center mb-4 fw-bold text-primary text-dark">Documentos Institucionales</h2>
-  <p class="text-center text-secondary mb-5">Aquí encontrarás los documentos oficiales de la Fundación Huella Para El Futuro.</p>
+      <div class="row justify-content-center mb-5">
+        <div class="col-lg-10">
+          <img src="img/bg-banner.jpg" alt="Banner Funde Huella" class="img-fluid rounded-4 shadow-sm drop-shadow w-100" style="max-height: 450px; object-fit: cover;">
+        </div>
+      </div>
+
+      <!-- Tarjetas Misión y Visión con acento lateral -->
+      <div class="row g-4 mb-5">
+        <div class="col-md-6">
+          <div class="card h-100 border-0 border-accent-primary shadow-sm bg-light p-4 rounded-4 card-accent">
+            <div class="card-body">
+              <h3 class="fw-bold text-dark mb-3">
+                <i class="bi bi-bullseye text-primary me-2"></i>Nuestra Misión
+              </h3>
+              <p class="card-text text-secondary fs-5 mb-0">
+                Promover el desarrollo social de nuestro país por medio de acciones y programas que propicien el mejoramiento de la calidad de vida de las personas más vulnerables, a través de la administración de recursos privados y públicos nacionales e internacionales con quienes trabajamos en alianza.
+              </p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6">
+          <div class="card h-100 border-0 border-accent-primary shadow-sm bg-light p-4 rounded-4 card-accent">
+            <div class="card-body">
+              <h3 class="fw-bold text-dark mb-3">
+                <i class="bi bi-eye-fill text-primary me-2"></i>Nuestra Visión
+              </h3>
+              <p class="card-text text-secondary fs-5 mb-0">
+                Posicionarnos como una organización líder en el desarrollo de programas y proyectos innovadores y en la promoción de procesos sostenibles con impacto positivo en la comunidad en los que el individuo sea agente de su propio desarrollo y el cambio social que requiere nuestro país.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TARJETAS DE PAE Y LABORES SOCIALES (LÍNEAS Y DISEÑO LATERAL) -->
+      <div class="row text-center mt-5 mb-4">
+        <div class="col-lg-8 mx-auto">
+          <h3 class="fw-bold text-dark display-6">Nuestros Programas de Impacto Directo</h3>
+          <p class="text-secondary">Estrategias operativas de nutrición y transformación comunitaria en Puerto Boyacá.</p>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <!-- Tarjeta 1: PAE -->
+        <div class="col-lg-7">
+          <div class="card h-100 border-0 border-accent-success shadow-sm bg-light p-4 rounded-4 card-accent">
+            <div class="card-body d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex align-items-center mb-3">
+                  <div class="bg-success text-white rounded-circle p-3 me-3 d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                    <i class="bi bi-apple fs-4"></i>
+                  </div>
+                  <div>
+                    <h4 class="fw-bold text-dark mb-0">Programa de Alimentación Escolar (PAE)</h4>
+                    <small class="text-success fw-bold text-uppercase">Alianza Alcaldía Municipal de Puerto Boyacá</small>
+                  </div>
+                </div>
+                <p class="card-text text-secondary fs-5">
+                  Garantizamos raciones alimentarias con estrictos estándares de inocuidad y valor nutricional para los estudiantes de las instituciones educativas del municipio, asegurando permanencia escolar y bienestar integral.
+                </p>
+              </div>
+              
+              <div class="row g-2 mt-3 pt-3 border-top text-center">
+                <div class="col-4">
+                  <span class="fw-bold text-dark d-block fs-5"><i class="bi bi-shield-check text-success me-1"></i>Inocuidad</span>
+                  <small class="text-muted">Control estricto</small>
+                </div>
+                <div class="col-4">
+                  <span class="fw-bold text-dark d-block fs-5"><i class="bi bi-pie-chart text-success me-1"></i>Balance</span>
+                  <small class="text-muted">Menú nutricional</small>
+                </div>
+                <div class="col-4">
+                  <span class="fw-bold text-dark d-block fs-5"><i class="bi bi-truck text-success me-1"></i>Cobertura</span>
+                  <small class="text-muted">Sector urbano y rural</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta 2: Labores Sociales Comunitarias -->
+        <div class="col-lg-5">
+          <div class="card h-100 border-0 border-accent-warning shadow-sm bg-light p-4 rounded-4 card-accent">
+            <div class="card-body d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex align-items-center mb-3">
+                  <div class="bg-warning text-dark rounded-circle p-3 me-3 d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                    <i class="bi bi-people-fill fs-4"></i>
+                  </div>
+                  <div>
+                    <h4 class="fw-bold text-dark mb-0">Gestión y Acompañamiento Social</h4>
+                    <small class="text-warning text-dark fw-bold text-uppercase">Trabajo de campo e infraestructura</small>
+                  </div>
+                </div>
+                <p class="card-text text-secondary">
+                  Desarrollamos intervenciones comunitarias focalizadas, jornadas recreativas, entrega de ayudas institucionales y fortalecimiento de espacios de desarrollo comunitario en los barrios y corregimientos.
+                </p>
+              </div>
+
+              <div class="bg-white p-3 rounded-3 shadow-sm mt-3">
+                <div class="d-flex align-items-center justify-content-between">
+                  <span class="fw-bold text-dark"><i class="bi bi-heart-pulse text-danger me-2"></i>Impacto Comunitario</span>
+                  <span class="badge bg-warning text-dark">Activo 2026</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- NUEVO MÓDULO: CANAL OFICIAL DE WHATSAPP -->
+      <div class="row mt-5">
+        <div class="col-12">
+          <div class="p-4 p-md-5 whatsapp-channel-card text-white shadow-lg position-relative overflow-hidden">
+            <div class="row align-items-center position-relative z-1">
+              <div class="col-lg-8 mb-4 mb-lg-0">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                  <span class="bg-white text-success rounded-circle p-2 d-inline-flex align-items-center justify-content-center" style="width: 55px; height: 55px;">
+                    <i class="bi bi-whatsapp fs-2"></i>
+                  </span>
+                  <div>
+                    <span class="badge bg-success rounded-pill px-3 py-1 text-uppercase fw-semibold mb-1">¡Nuevo Canal Oficial!</span>
+                    <h3 class="fw-bold mb-0 text-white">Sigue los avances de Funde Huella en WhatsApp</h3>
+                  </div>
+                </div>
+                <p class="mb-0 text-white-50 fs-5">
+                  ¿Quieres ver de cerca las entregas del PAE, comités técnicos y labor social en tiempo real? Únete a nuestro canal exclusivo de actualizaciones.
+                </p>
+              </div>
+              <div class="col-lg-4 text-lg-end">
+                <!-- Sustituir la URL con el enlace directo del Canal de Funde Huella -->
+                <a href="https://whatsapp.com/channel/TU_CODIGO_DE_CANAL_AQUI" target="_blank" class="btn btn-light btn-lg rounded-pill px-4 py-3 fw-bold shadow-sm text-dark d-inline-flex align-items-center gap-2">
+                  <i class="bi bi-whatsapp text-success fs-4"></i> Unirme al Canal
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+    
+    <div class="container my-5" id="documentos">
+      <h2 class="text-center mb-4 fw-bold text-primary text-dark">Documentos Institucionales</h2>
+      <p class="text-center text-secondary mb-5">Aquí encontrarás los documentos oficiales de la Fundación Huella Para El Futuro.</p>
   
   <!-- FILA DE BOOTSTRAP - AQUÍ SE ORGANIZA LAS TARJETAS EN COLUMNAS DE MANERA RESPONSIVA -->
   <div class="row">
@@ -178,7 +273,7 @@
           }
         }
     } else {
-      echo '<div class="col-12"><p class="text-center text-danger">La carpeta de documentos no está disponible.>/p></div>';
+      echo '<div class="col-12"><p class="text-center text-danger">La carpeta de documentos no está disponible.</p></div>';
     }
     ?>
     </div>
