@@ -16,3 +16,9 @@ Thumbs.db
 
 # Variables de entorno (Seguridad)
 .env
+
+config/db.php
+private_docs/
+portal/setup_inicial.php
+portal/setup_inicial.php
+portal/agregar_th.php

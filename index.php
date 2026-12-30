@@ -8,75 +8,230 @@
     <title>FundeHuella - Sitio Oficial </title>
 
     <!-- CSS CAMBIO BOOTSTRAP 5-->
-    <link rel="stylesheet" href="css/style.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css?v=6">
   </head>
 </html>
 
 <body data-bs-spy="scroll" data-bs-target="#navbarNav">
   <!-- contenido principal -->
   <!-- Barra de navegación Bootstrap 5 -->
-  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
-    <div class="container-fluid">
+  <header class="corporate-header sticky-top">
+    <nav class="navbar navbar-expand-lg py-2">
+      <div class="container">
+        
+        <!-- Logo -->
+        <a class="navbar-brand py-0" href="#inicio">
+          <img src="img/newlogofundehuella.jpg" alt="Fundación Huella Para El Futuro" style="height: 65px; width: auto;">
+        </a>
 
-    <!-- LOGO Y NOMBRE -->
-    <a class="navbar-brand fw-bold" href="#">Fundación Huella Para El Futuro</a>
-    
-    <!-- BOTÓN MENÚ PARA MOVILES (CAMBIO A DATA-BS-) -->
-     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-     </button>
+        <!-- Botón móvil -->
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#menuMinimalista" aria-controls="menuMinimalista" aria-expanded="false" aria-label="Abrir menú">
+          <i class="bi bi-list fs-1 text-dark"></i>
+        </button>
 
-    <!-- MENÚ DE NAVEGACIÓN -->
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item">
-            <a class="nav-link" href="#inicio">Inicio</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#nosotros">Nosotros</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#documentos">Documentos</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#contacto">Contacto</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#comunidad-social">Redes Sociales</a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
+        <!-- Todas las Opciones de Navegación -->
+        <div class="collapse navbar-collapse" id="menuMinimalista">
+          <ul class="navbar-nav mx-auto gap-1 mt-3 mt-lg-0">
+            <li class="nav-item">
+              <a class="nav-link nav-minimal-link" href="#inicio">Inicio</a>
+            </li>
+            
+            <!-- Desplegable Nosotros -->
+            <li class="nav-item dropdown hover-dropdown">
+              <a class="nav-link nav-minimal-link dropdown-toggle" href="#nosotros" id="nosotrosDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Nosotros
+              </a>
+              <ul class="dropdown-menu dropdown-menu-corporativo" aria-labelledby="nosotrosDropdown">
+                <li>
+                  <a class="dropdown-item" href="#nosotros">
+                    <span class="dropdown-icon"><i class="bi bi-bullseye"></i></span>
+                    <div>
+                      <span class="d-block fw-bold">Misión y Visión</span>
+                      <small class="text-muted dropdown-desc">Nuestra identidad desde 2007</small>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="#valores">
+                    <span class="dropdown-icon"><i class="bi bi-shield-check"></i></span>
+                    <div>
+                      <span class="d-block fw-bold">Valores Corporativos</span>
+                      <small class="text-muted dropdown-desc">Principios de gestión social</small>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="#politicas">
+                    <span class="dropdown-icon"><i class="bi bi-file-earmark-ruled"></i></span>
+                    <div>
+                      <span class="d-block fw-bold">Políticas Empresariales</span>
+                      <small class="text-muted dropdown-desc">Inocuidad, ética y PQRS</small>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="#objetivos">
+                    <span class="dropdown-icon"><i class="bi bi-graph-up-arrow"></i></span>
+                    <div>
+                      <span class="d-block fw-bold">Objetivos Institucionales</span>
+                      <small class="text-muted dropdown-desc">Metas e impacto regional</small>
+                    </div>
+                  </a>
+                </li>
+              </ul>
+            </li>
 
-  <!-- Sección de Bienvenida :) -->
-  <!-- El id="inicio" sirve para que el menú principal salte aquí -->
-
-  <header id="inicio" class="hero-section text-white d-flex align-items-center text-center">
-    <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-lg-10">
-          <!-- LOGO -->
-          <img src="img/iconfunde.png" alt="Logo Fundehuella" class="img-fluid mb-4 drop-shadow" style="max-height:300px;">
           
-          <h1 class="display-3 fw-bold mb-4">Bienvenidos a FundeHuella</h1>
-          <p class="lead mb-5 fs-4">Construyendo una sociedad más digna y humana para los niños, niñas, adolecentes y jóvenes.</p>
+            <li class="nav-item">
+              <a class="nav-link nav-minimal-link" href="#documentos">Documentos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link nav-minimal-link" href="#contacto">Contacto / PQRS</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link nav-minimal-link" href="#comunidad-social">Redes Sociales</a>
+            </li>
+          </ul>
 
-          <!-- Botones de acción -->
-          <a href="#nosotros" class="btn btn-primary btn-jg px-5 py-3 rounded-pill shadow me-3 fw-bold">Conoce Nuestra Labor</a>
-          <a href="#contacto" class="btn btn-outline-light btn-lg px-5 py-3 rounded-pill shadow fw-bold">Contáctanos</a>
+          <!-- Acceso Directo al Canal de WhatsApp -->
+          <div class="d-flex flex-wrap align-items-center gap-2 mt-3 mt-lg-0">
+            <div class="dropdown hover-dropdown">
+              <a class="btn btn-sm rounded-pill px-3 py-2 fw-bold text-white dropdown-toggle d-inline-flex align-items-center gap-1"
+                 href="portal/documentos.php" role="button" data-bs-toggle="dropdown" aria-expanded="false"
+                 style="background-color: var(--fh-teal); font-size: 0.78rem;">
+                <i class="bi bi-shield-lock-fill"></i>
+                <span>Portal SG-SST</span>
+              </a>
+              <ul class="dropdown-menu dropdown-menu-end dropdown-menu-corporativo">
+                <li>
+                  <a class="dropdown-item" href="portal/documentos.php">
+                    <span class="dropdown-icon"><i class="bi bi-file-earmark-pdf-fill"></i></span>
+                    <div>
+                      <span class="d-block fw-bold">Documentos SG-SST</span>
+                      <small class="text-muted dropdown-desc">Reglamento Interno y portal</small>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="portal/login.php">
+                    <span class="dropdown-icon"><i class="bi bi-box-arrow-in-right"></i></span>
+                    <div>
+                      <span class="d-block fw-bold">Iniciar sesión</span>
+                      <small class="text-muted dropdown-desc">Acceso personal autorizado</small>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="portal/registro.php">
+                    <span class="dropdown-icon"><i class="bi bi-person-plus-fill"></i></span>
+                    <div>
+                      <span class="d-block fw-bold">Registro trabajadores</span>
+                      <small class="text-muted dropdown-desc">Solicitud de acceso interno</small>
+                    </div>
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <a href="#canal-whatsapp" class="btn btn-whatsapp-minimal d-inline-flex align-items-center gap-2">
+              <i class="bi bi-whatsapp fs-6"></i>
+              <span>Canal PAE</span>
+            </a>
+          </div>
         </div>
+
       </div>
-    </div>
+    </nav>
   </header>
+
+  <!-- HERO CARRUSEL CON IMAGEN COMPLETA -->
+  <section id="inicio" class="p-0">
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5500">
+      <div class="carousel-inner">
+        
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <div class="hero-img-wrapper">
+            <img src="img/katepae_resultado.webp" alt="Labor social con niñez en Puerto Boyacá" class="hero-full-img">
+            <div class="hero-caption-overlay">
+              <div class="container">
+                <div class="col-lg-8 text-white">
+                  <h1 class="h2 fw-bold text-uppercase lh-sm mb-3">
+                    Construyendo una sociedad más digna y humana para la niñez y juventud de Puerto Boyacá
+                  </h1>
+                  <a href="#programas" class="btn fw-bold px-4 py-2 text-uppercase" style="background-color: var(--fh-gold); color: #1e293b;">
+                    Conoce Nuestra Labor
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <div class="hero-img-wrapper">
+            <img src="img/Funde_huella_bodega_resultado.webp" alt="Programa de Alimentación Escolar PAE" class="hero-full-img">
+            <div class="hero-caption-overlay">
+              <div class="container">
+                <div class="col-lg-8 text-white">
+                  <h2 class="h2 fw-bold text-uppercase lh-sm mb-3">
+                    Ejecución transparente del Programa de Alimentación Escolar (PAE) con altos estándares de calidad
+                  </h2>
+                  <a href="#canal-whatsapp" class="btn btn-success fw-bold px-4 py-2 text-uppercase">
+                    <i class="bi bi-whatsapp me-2"></i>Seguir Avances en Vivo
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item">
+          <div class="hero-img-wrapper">
+            <img src="img/bodegaslide3_resultado.webp" alt="Impacto regional Funde Huella" class="hero-full-img">
+            <div class="hero-caption-overlay">
+              <div class="container">
+                <div class="col-lg-8 text-white">
+                  <h2 class="h2 fw-bold text-uppercase lh-sm mb-3">
+                    20 años liderando proyectos sociales y comunitarios de alto impacto regional
+                  </h2>
+                  <a href="#contacto" class="btn btn-outline-light fw-bold px-4 py-2 text-uppercase">
+                    Contáctanos / PQRS
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Controles Laterales -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+      </button>
+    </div>
+
+    <!-- Franja Institucional Inferior -->
+    <div class="hero-bottom-strip">
+      Compromiso Social y Desarrollo Comunitario
+    </div>
+  </section>
 
   <!-- SECCIÓN NOSOTROS, PAE Y LABORES SOCIALES -->
   <section id="nosotros" class="py-5">
     <div class="container my-5">
       
-      <!-- Qué hacemos y Por qué lo hacemos -->
+      <!-- Quiénes Somos -->
       <div class="row text-center mb-5">
         <div class="col-lg-8 mx-auto">
           <span class="badge bg-primary rounded-pill px-3 py-2 text-uppercase mb-2 fw-semibold">Nuestra Esencia</span>
@@ -89,11 +244,11 @@
 
       <div class="row justify-content-center mb-5">
         <div class="col-lg-10">
-          <img src="img/bg-banner.jpg" alt="Banner Funde Huella" class="img-fluid rounded-4 shadow-sm drop-shadow w-100" style="max-height: 450px; object-fit: cover;">
+          <img src="img/newlogofundehuella.jpg" alt="Banner Funde Huella" class="img-fluid rounded-4 shadow-sm drop-shadow w-100" style="max-height: 450px; object-fit: cover;">
         </div>
       </div>
 
-      <!-- Tarjetas Misión y Visión con acento lateral -->
+      <!-- Tarjetas Misión y Visión con acento lateral azul -->
       <div class="row g-4 mb-5">
         <div class="col-md-6">
           <div class="card h-100 border-0 border-accent-primary shadow-sm bg-light p-4 rounded-4 card-accent">
@@ -122,7 +277,7 @@
         </div>
       </div>
 
-      <!-- TARJETAS DE PAE Y LABORES SOCIALES (LÍNEAS Y DISEÑO LATERAL) -->
+      <!-- SECCIÓN PAE Y LABORES SOCIALES (LÍNEAS DE ACENTO LATERAL) -->
       <div class="row text-center mt-5 mb-4">
         <div class="col-lg-8 mx-auto">
           <h3 class="fw-bold text-dark display-6">Nuestros Programas de Impacto Directo</h3>
@@ -131,7 +286,7 @@
       </div>
 
       <div class="row g-4">
-        <!-- Tarjeta 1: PAE -->
+        <!-- Tarjeta 1: PAE (Borde verde) -->
         <div class="col-lg-7">
           <div class="card h-100 border-0 border-accent-success shadow-sm bg-light p-4 rounded-4 card-accent">
             <div class="card-body d-flex flex-column justify-content-between">
@@ -142,33 +297,33 @@
                   </div>
                   <div>
                     <h4 class="fw-bold text-dark mb-0">Programa de Alimentación Escolar (PAE)</h4>
-                    <small class="text-success fw-bold text-uppercase">Alianza Alcaldía Municipal de Puerto Boyacá</small>
+                    <small class="text-success fw-bold text-uppercase">Alcaldía Municipal de Puerto Boyacá & Funde Huella</small>
                   </div>
                 </div>
                 <p class="card-text text-secondary fs-5">
-                  Garantizamos raciones alimentarias con estrictos estándares de inocuidad y valor nutricional para los estudiantes de las instituciones educativas del municipio, asegurando permanencia escolar y bienestar integral.
+                  Garantizamos raciones alimentarias con estrictos estándares de inocuidad y valor nutricional para los estudiantes de las instituciones educativas del municipio, asegurando permanencia escolar y desarrollo integral.
                 </p>
               </div>
               
               <div class="row g-2 mt-3 pt-3 border-top text-center">
                 <div class="col-4">
-                  <span class="fw-bold text-dark d-block fs-5"><i class="bi bi-shield-check text-success me-1"></i>Inocuidad</span>
+                  <span class="fw-bold text-dark d-block fs-6"><i class="bi bi-shield-check text-success me-1"></i>Inocuidad</span>
                   <small class="text-muted">Control estricto</small>
                 </div>
                 <div class="col-4">
-                  <span class="fw-bold text-dark d-block fs-5"><i class="bi bi-pie-chart text-success me-1"></i>Balance</span>
+                  <span class="fw-bold text-dark d-block fs-6"><i class="bi bi-pie-chart text-success me-1"></i>Balance</span>
                   <small class="text-muted">Menú nutricional</small>
                 </div>
                 <div class="col-4">
-                  <span class="fw-bold text-dark d-block fs-5"><i class="bi bi-truck text-success me-1"></i>Cobertura</span>
-                  <small class="text-muted">Sector urbano y rural</small>
+                  <span class="fw-bold text-dark d-block fs-6"><i class="bi bi-truck text-success me-1"></i>Cobertura</span>
+                  <small class="text-muted">Urbano y rural</small>
                 </div>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- Tarjeta 2: Labores Sociales Comunitarias -->
+        <!-- Tarjeta 2: Labores Sociales (Borde amarillo/dorado) -->
         <div class="col-lg-5">
           <div class="card h-100 border-0 border-accent-warning shadow-sm bg-light p-4 rounded-4 card-accent">
             <div class="card-body d-flex flex-column justify-content-between">
@@ -179,17 +334,17 @@
                   </div>
                   <div>
                     <h4 class="fw-bold text-dark mb-0">Gestión y Acompañamiento Social</h4>
-                    <small class="text-warning text-dark fw-bold text-uppercase">Trabajo de campo e infraestructura</small>
+                    <small class="text-warning text-dark fw-bold text-uppercase">Trabajo de campo comunitario</small>
                   </div>
                 </div>
-                <p class="card-text text-secondary">
-                  Desarrollamos intervenciones comunitarias focalizadas, jornadas recreativas, entrega de ayudas institucionales y fortalecimiento de espacios de desarrollo comunitario en los barrios y corregimientos.
+                <p class="card-text text-secondary fs-5">
+                  Desarrollamos intervenciones comunitarias focalizadas, jornadas recreativas, entrega de apoyos institucionales y fortalecimiento del tejido social en los barrios y corregimientos del municipio.
                 </p>
               </div>
 
               <div class="bg-white p-3 rounded-3 shadow-sm mt-3">
                 <div class="d-flex align-items-center justify-content-between">
-                  <span class="fw-bold text-dark"><i class="bi bi-heart-pulse text-danger me-2"></i>Impacto Comunitario</span>
+                  <span class="fw-bold text-dark"><i class="bi bi-heart-fill text-danger me-2"></i>Impacto Comunitario</span>
                   <span class="badge bg-warning text-dark">Activo 2026</span>
                 </div>
               </div>
@@ -201,7 +356,8 @@
       <!-- NUEVO MÓDULO: CANAL OFICIAL DE WHATSAPP -->
       <div class="row mt-5">
         <div class="col-12">
-          <div class="p-4 p-md-5 whatsapp-channel-card text-white shadow-lg position-relative overflow-hidden">
+          <div class="p-4 p-md-5 text-white shadow-lg position-relative overflow-hidden rounded-4" 
+               style="background: linear-gradient(135deg, #111b21 0%, #075e54 50%, #00a884 100%);">
             <div class="row align-items-center position-relative z-1">
               <div class="col-lg-8 mb-4 mb-lg-0">
                 <div class="d-flex align-items-center gap-3 mb-3">
@@ -210,16 +366,16 @@
                   </span>
                   <div>
                     <span class="badge bg-success rounded-pill px-3 py-1 text-uppercase fw-semibold mb-1">¡Nuevo Canal Oficial!</span>
-                    <h3 class="fw-bold mb-0 text-white">Sigue los avances de Funde Huella en WhatsApp</h3>
+                    <h3 class="fw-bold mb-0 text-white">Canal de Avances de Funde Huella en WhatsApp</h3>
                   </div>
                 </div>
                 <p class="mb-0 text-white-50 fs-5">
-                  ¿Quieres ver de cerca las entregas del PAE, comités técnicos y labor social en tiempo real? Únete a nuestro canal exclusivo de actualizaciones.
+                  Mantente informado sobre las entregas del PAE, comités técnicos, actividades en escuelas y labores sociales en tiempo real.
                 </p>
               </div>
               <div class="col-lg-4 text-lg-end">
                 <!-- Sustituir la URL con el enlace directo del Canal de Funde Huella -->
-                <a href="https://whatsapp.com/channel/TU_CODIGO_DE_CANAL_AQUI" target="_blank" class="btn btn-light btn-lg rounded-pill px-4 py-3 fw-bold shadow-sm text-dark d-inline-flex align-items-center gap-2">
+                <a href="https://whatsapp.com/channel/0029VbDyiyN9xVJjwtjQvu42" target="_blank" class="btn btn-light btn-lg rounded-pill px-4 py-3 fw-bold shadow-sm text-dark d-inline-flex align-items-center gap-2">
                   <i class="bi bi-whatsapp text-success fs-4"></i> Unirme al Canal
                 </a>
               </div>
@@ -227,98 +383,488 @@
           </div>
         </div>
       </div>
+      
+    </div>
+  </section>
+
+  <!-- ===================================================
+       SECCIÓN VALORES CORPORATIVOS (ESTILO TARJETAS)
+       =================================================== -->
+  <section id="valores" class="valores-section py-5">
+    <div class="container my-4">
+      
+      <div class="row text-center mb-5">
+        <div class="col-lg-8 mx-auto">
+          <span class="badge rounded-pill px-3 py-2 text-uppercase mb-2 fw-bold" style="background-color: rgba(234, 179, 8, 0.2); color: var(--fh-gold);">
+            Principios Institucionales
+          </span>
+          <h2 class="fw-bold display-5 mb-2" style="color: var(--fh-gold);">Nuestros Valores Corporativos</h2>
+          <p class="text-white-50 fs-5">Los pilares éticos y operativos que guían cada intervención social y nutricional en el territorio.</p>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <!-- Valor 1 -->
+        <div class="col-md-4">
+          <div class="valor-card">
+            <img src="img/economa_resultado.webp" alt="Confiabilidad y Transparencia" class="valor-card-img" loading="lazy" decoding="async">
+            <h3 class="valor-card-title">Confiabilidad y Transparencia</h3>
+            <p class="text-secondary text-center mb-0">
+              Administramos con rigor técnico y ético los recursos públicos y privados, brindando total seguridad y rendición de cuentas a las entidades aliadas y a la comunidad.
+            </p>
+          </div>
+        </div>
+
+        <!-- Valor 2 -->
+        <div class="col-md-4">
+          <div class="valor-card">
+            <img src="img/revisiónpae_resultado.webp" alt="Calidad e Inocuidad" class="valor-card-img" loading="lazy" decoding="async">
+            <h3 class="valor-card-title">Calidad e Inocuidad</h3>
+            <p class="text-secondary text-center mb-0">
+              Garantizamos procesos certificados en manipulación y entrega alimentaria dentro del PAE, asegurando bienestar nutricional y alta satisfacción en cada institución educativa.
+            </p>
+          </div>
+        </div>
+
+        <!-- Valor 3 -->
+        <div class="col-md-4">
+          <div class="valor-card">
+            <img src="img/raulfundehuella_resultado.webp" alt="Vocación y Profesionalismo" class="valor-card-img" loading="lazy" decoding="async">
+            <h3 class="valor-card-title">Vocación y Profesionalismo</h3>
+            <p class="text-secondary text-center mb-0">
+              Contamos con talento humano comprometido, capacitado y sensible frente a las necesidades de niños, jóvenes, adultos mayores y familias vulnerables.
+            </p>
+          </div>
+        </div>
+
+        <!-- Valor 4 -->
+        <div class="col-md-4">
+          <div class="valor-card">
+            <img src="img/barriozapato.webp" alt="Compromiso Social y Comunitario" class="valor-card-img" loading="lazy" decoding="async">
+            <h3 class="valor-card-title">Compromiso Social y Comunitario</h3>
+            <p class="text-secondary text-center mb-0">
+              Fomentamos la participación activa de la comunidad en programas sociales, promoviendo la cohesión, el liderazgo y el desarrollo integral de los territorios.
+            </p>
+          </div>
+      </div>
+
+      <!-- Valor 5 -->
+      <div class="col-md-4">
+          <div class="valor-card">
+            <img src="img/salidasantamarta_resultado.webp" alt="Innovación y Mejora Continua" class="valor-card-img" loading="lazy" decoding="async">
+            <h3 class="valor-card-title">Innovación y Mejora Continua</h3>
+            <p class="text-secondary text-center mb-0">
+              Implementamos soluciones creativas y eficientes en la gestión de programas, optimizando recursos y maximizando el impacto positivo en la comunidad.
+            </p>
+          </div>
+        </div>
+
+        <!-- Valor 6 -->
+        <div class="col-md-4">
+          <div class="valor-card">
+            <img src="img/comite.webp" alt="Responsabilidad y Ética Profesional" class="valor-card-img" loading="lazy" decoding="async">
+            <h3 class="valor-card-title">Responsabilidad y Ética Profesional</h3>
+            <p class="text-secondary text-center mb-0">
+              Actuamos con integridad, respeto y compromiso, asegurando que cada acción esté alineada con los principios éticos de nuestra fundación y las expectativas de la comunidad.
+            </p>
+          </div>
+        </div>
 
     </div>
   </section>
-    
-    <div class="container my-5" id="documentos">
-      <h2 class="text-center mb-4 fw-bold text-primary text-dark">Documentos Institucionales</h2>
-      <p class="text-center text-secondary mb-5">Aquí encontrarás los documentos oficiales de la Fundación Huella Para El Futuro.</p>
-  
-  <!-- FILA DE BOOTSTRAP - AQUÍ SE ORGANIZA LAS TARJETAS EN COLUMNAS DE MANERA RESPONSIVA -->
-  <div class="row">
-    <?php
-    $directorio = "esal/doc/";
 
-    // VERIFICACIÓN SI LA CARPETA EXISTE O ESTA EN EL SERVIDOR
-    if (is_dir($directorio)) {
-      // SE ESCANEA LOS ARCHIVOS DENTRO DEL DIRECTORIO.
-      $archivos = scandir($directorio);
+  <!-- ===================================================
+       SECCIÓN OBJETIVOS INSTITUCIONALES (ASIMÉTRICA)
+       =================================================== -->
+  <!-- ===================================================
+       SECCIÓN POLÍTICAS EMPRESARIALES (ACORDEÓN)
+       =================================================== -->
+  <section id="politicas" class="politicas-section py-5">
+    <div class="container my-4">
       
-      foreach ($archivos as $archivo) {
-        // FILTRO PARA IGNORAR LOS DIRECTORIOS "." Y ".." PARA SOLO ARCHIVOS PDF 
-        if ($archivo != "." && $archivo != ".." && strtolower(pathinfo($archivo, PATHINFO_EXTENSION)) == "pdf") {
-          // Limpiamos el nombre del archivo para que se vea estético (remplaza guiones/pisos por espacios)
-          $nombre_limpio = ucwords(str_replace(['-', '_'], ' ', pathinfo($archivo, PATHINFO_FILENAME)));
-      ?>
-          <!-- Columna de Bootstrap 5 para cada tarjeta: 1 columna en celular (col-12), 2 en tablets (col-md-6), 3 en escritorios (col-lg-4) -->
-          <div class="col-12 col-md-6 col-lg-4 mb-4">
-            <div class="card h-100 shadow-sm border-0 bg-light">
-              <div class="card-body d-flex flex-column justify-content-between">
-                <div>
-                  <h5 class="card-title fw-bold text-dark mb-2">
-                    <?php echo $nombre_limpio; ?>
-                  </h5>
-                  <p class="card-text text-muted small">
-                    Archivo oficial en formato PDF listo para visualizacicón o descarga.
-                  </p>
+      <div class="row justify-content-center mb-5">
+        <div class="col-lg-9 d-flex flex-column flex-md-row align-items-center justify-content-center gap-3 text-center text-md-start">
+          <div class="rounded-4 p-3 d-inline-flex align-items-center justify-content-center shadow-sm" style="background-color: var(--fh-teal); color: #ffffff;">
+            <i class="bi bi-shield-lock-fill fs-1"></i>
+          </div>
+          <div>
+            <h2 class="fw-bold display-6 text-dark mb-1">Conoce nuestras políticas institucionales</h2>
+            <p class="text-secondary mb-0 fs-5">Lineamientos de transparencia, inocuidad alimentaria y atención ciudadana.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <div class="accordion politicas-accordion shadow-sm rounded-4" id="accordionPoliticas">
+            
+            <!-- Política 1 -->
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#polInocuidad">
+                  Política de Inocuidad y Calidad Alimentaria (PAE)
+                </button>
+              </h3>
+              <div id="polInocuidad" class="accordion-collapse collapse" data-bs-parent="#accordionPoliticas">
+                <div class="accordion-body">
+                  Fundación Huella Para El Futuro garantiza el cumplimiento estricto de las Buenas Prácticas de Manufactura (BPM), cadenas de frío, trazabilidad de materias primas y protocolos sanitarios vigentes en la preparación y entrega de raciones del Programa de Alimentación Escolar.
                 </div>
-                <a href="<?php echo $directorio . $archivo; ?>" target="_blank" class="btn btn-outline-primary mt-3 w-100">
-                    Abrir PDF 
+              </div>
+            </div>
+
+            <!-- Política 2 -->
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#polPqrs">
+                  Política de Atención Ciudadana y Gestión de PQRS
+                </button>
+              </h3>
+              <div id="polPqrs" class="accordion-collapse collapse" data-bs-parent="#accordionPoliticas">
+                <div class="accordion-body">
+                  Toda Petición, Queja, Reclamo o Sugerencia presentada por padres de familia, rectores, veedurías o ciudadanos es radicada, verificada en campo y respondida dentro de los términos legales establecidos, garantizando transparencia y mejora continua.
+                </div>
+              </div>
+            </div>
+
+            <!-- Política 3 -->
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#polSarlaft">
+                  Política de Transparencia, Ética y Prevención SARLAFT
+                </button>
+              </h3>
+              <div id="polSarlaft" class="accordion-collapse collapse" data-bs-parent="#accordionPoliticas">
+                <div class="accordion-body">
+                  Como Entidad Sin Ánimo de Lucro (ESAL), rechazamos cualquier acto de corrupción, soborno o conflicto de intereses, asegurando que la totalidad de los recursos públicos y privados se destinen exclusivamente al objeto social de nuestros programas.
+                </div>
+              </div>
+            </div>
+
+            <!-- Política 4 -->
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#polSocial">
+                  Política de Responsabilidad Social y Derechos Humanos
+                </button>
+              </h3>
+              <div id="polSocial" class="accordion-collapse collapse" data-bs-parent="#accordionPoliticas">
+                <div class="accordion-body">
+                  Promovemos la inclusión, el respeto por la dignidad humana y la protección integral de niños, niñas, adolescentes, jóvenes y población vulnerable en cada una de nuestras intervenciones comunitarias.
+                </div>
+              </div>
+            </div>
+
+            <!-- Política 5 -->
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#polSst">
+                  Política de Seguridad y Salud en el Trabajo (SG-SST)
+                </button>
+              </h3>
+              <div id="polSst" class="accordion-collapse collapse" data-bs-parent="#accordionPoliticas">
+                <div class="accordion-body">
+                  Protegemos la integridad física y mental de nuestras manipuladoras de alimentos, coordinadores logísticos y equipo administrativo mediante capacitación continua, dotación adecuada y prevención de riesgos laborales.
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <section id="objetivos" class="objetivos-section py-5">
+    <div class="container my-4">
+      
+      <div class="row text-center mb-5">
+        <div class="col-lg-8 mx-auto">
+          <h2 class="fw-bold display-5" style="color: var(--fh-teal);">Objetivos Institucionales</h2>
+          <p class="text-secondary fs-5">Nuestra hoja de ruta estratégica para el fortalecimiento comunitario en Puerto Boyacá.</p>
+        </div>
+      </div>
+
+      <div class="row align-items-center g-5">
+        
+        <!-- Columna Izquierda: Lista con Íconos Circulares -->
+        <div class="col-lg-6">
+          
+          <div class="objetivo-item">
+            <div class="objetivo-icon objetivo-icon-gold">
+              <i class="bi bi-heart-pulse-fill"></i>
+            </div>
+            <div>
+              <h5 class="fw-bold text-dark mb-1">Bienestar y Seguridad Alimentaria</h5>
+              <p class="text-secondary mb-0">
+                Garantizar el acceso oportuno a complementos nutricionales balanceados que contribuyan a la permanencia escolar y el desarrollo integral de la niñez y juventud.
+              </p>
+            </div>
+          </div>
+
+          <div class="objetivo-item">
+            <div class="objetivo-icon objetivo-icon-teal">
+              <i class="bi bi-people-fill"></i>
+            </div>
+            <div>
+              <h5 class="fw-bold text-dark mb-1">Liderazgo y Aliado Estratégico</h5>
+              <p class="text-secondary mb-0">
+                Consolidarnos como una entidad sin ánimo de lucro referente en la ejecución transparente de proyectos sociales de alto impacto en Boyacá y el Magdalena Medio.
+              </p>
+            </div>
+          </div>
+
+          <div class="objetivo-item">
+            <div class="objetivo-icon objetivo-icon-gold">
+              <i class="bi bi-diagram-3-fill"></i>
+            </div>
+            <div>
+              <h5 class="fw-bold text-dark mb-1">Alianzas Público-Privadas Sostenibles</h5>
+              <p class="text-secondary mb-0">
+                Articular esfuerzos institucionales con entidades gubernamentales, sector empresarial y organizaciones comunitarias para ampliar la cobertura de nuestros programas.
+              </p>
+            </div>
+          </div>
+
+          <div class="objetivo-item">
+            <div class="objetivo-icon objetivo-icon-teal">
+              <i class="bi bi-award-fill"></i>
+            </div>
+            <div>
+              <h5 class="fw-bold text-dark mb-1">Mejora Continua y Excelencia Operativa</h5>
+              <p class="text-secondary mb-0">
+                Optimizar permanentemente nuestros estándares de calidad, logística y atención ciudadana (PQRS) en cada intervención social realizada.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Columna Derecha: Fotografía con Barra Degradada Lateral -->
+        <div class="col-lg-6">
+          <div class="objetivos-media-wrapper">
+            <div class="objetivos-deco-bar"></div>
+            <img src="img/salidasantamarta_resultado.webp" alt="Equipo de trabajo Funde Huella" class="objetivos-photo">
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================
+       SECCIÓN DOCUMENTOS PÚBLICOS Y PORTAL RESTRINGIDO
+       =================================================== -->
+  <section id="documentos" class="container my-5 py-4">
+    <div class="text-center mb-5">
+      <span class="badge rounded-pill px-3 py-2 text-uppercase mb-2 fw-bold"
+            style="background-color: rgba(23, 133, 130, 0.12); color: var(--fh-teal);">
+        Transparencia y Gestión
+      </span>
+      <h2 class="fw-bold display-6 text-dark mb-2">Documentos Oficiales</h2>
+      <p class="text-secondary fs-6 mb-0">
+        Consulta pública de documentos autorizados y acceso seguro al repositorio interno de Funde Huella.
+      </p>
+    </div>
+
+    <!-- SOLO LOS 2 DOCUMENTOS PÚBLICOS -->
+    <div class="row g-4 justify-content-center mb-4">
+      <!-- ESAL público -->
+      <div class="col-md-6 col-lg-5">
+        <div class="card border-0 shadow-sm rounded-4 h-100 p-4 border-accent-primary">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <span class="badge bg-primary bg-opacity-10 text-primary rounded-pill px-3 py-2">ESAL &middot; 01</span>
+            <span class="badge bg-success rounded-pill px-2 py-1">
+              <i class="bi bi-globe2 me-1"></i>Público
+            </span>
+          </div>
+          <h3 class="h5 fw-bold text-dark mb-2">01 Informe de Gestión</h3>
+          <p class="text-secondary small flex-grow-1 mb-4">
+            Archivo oficial en formato PDF disponible para visualización pública en línea.
+          </p>
+          <a href="portal/visor.php?codigo=ESAL-01" class="btn btn-outline-primary rounded-pill fw-semibold w-100">
+            <i class="bi bi-eye-fill me-2"></i>Visualizar documento
+          </a>
+        </div>
+      </div>
+
+      <!-- SG-SST público -->
+      <div class="col-md-6 col-lg-5">
+        <div class="card border-0 shadow-sm rounded-4 h-100 p-4 border-accent-success">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <span class="badge bg-success bg-opacity-10 text-success rounded-pill px-3 py-2">SG-SST &middot; SST-F-49</span>
+            <span class="badge bg-success rounded-pill px-2 py-1">
+              <i class="bi bi-globe2 me-1"></i>Público
+            </span>
+          </div>
+          <h3 class="h5 fw-bold text-dark mb-2">Reglamento Interno de Trabajo</h3>
+          <p class="text-secondary small flex-grow-1 mb-4">
+            Normativa laboral oficial disponible para consulta pública sin necesidad de iniciar sesión.
+          </p>
+          <a href="portal/visor.php?codigo=SST-F-49" class="btn btn-outline-success rounded-pill fw-semibold w-100">
+            <i class="bi bi-eye-fill me-2"></i>Visualizar documento
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ACCESO RESTRINGIDO POR ROLES -->
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+        <div class="bg-white rounded-4 shadow-sm p-4 border">
+          <div class="row g-4 align-items-center">
+            <div class="col-md-7">
+              <h3 class="h5 fw-bold text-dark mb-2">
+                <i class="bi bi-shield-lock-fill me-2" style="color: var(--fh-teal);"></i>Documentación interna y administrativa
+              </h3>
+              <ul class="list-unstyled small text-secondary mb-0">
+                <li class="mb-1">
+                  <i class="bi bi-check-circle-fill text-success me-2"></i>
+                  <strong>Trabajadores aprobados:</strong> acceden a los 12 documentos internos del SG-SST.
+                </li>
+                <li>
+                  <i class="bi bi-lock-fill text-danger me-2"></i>
+                  <strong>Administrador y Talento Humano:</strong> acceden además a los 9 documentos legales y financieros ESAL (02 al 10).
+                </li>
+              </ul>
+            </div>
+            <div class="col-md-5 d-flex flex-wrap justify-content-md-end gap-2">
+              <a href="portal/login.php" class="btn text-white rounded-pill px-4 fw-semibold" style="background-color: var(--fh-teal);">
+                <i class="bi bi-box-arrow-in-right me-1"></i>Iniciar sesión
+              </a>
+              <a href="portal/registro.php" class="btn btn-outline-dark rounded-pill px-3 fw-semibold">
+                <i class="bi bi-person-plus-fill me-1"></i>Registro trabajadores
+              </a>
+              <a href="portal/documentos.php" class="btn btn-sm btn-link text-decoration-none fw-semibold px-0 w-100 text-md-end" style="color: var(--fh-teal);">
+                Ir al Centro Documental &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================
+       SECCIÓN CONTACTO Y ATENCIÓN PQRS
+       =================================================== -->
+  <section id="contacto" class="contacto-pqrs-section py-5">
+    <div class="container my-4">
+      <div class="row g-5 align-items-start">
+        
+        <!-- Columna Izquierda: Información Institucional y Redes -->
+        <div class="col-lg-5">
+          <span class="badge rounded-pill px-3 py-2 text-uppercase mb-3 fw-bold" style="background-color: rgba(234, 179, 8, 0.2); color: var(--fh-gold);">
+            Canales de Atención
+          </span>
+          
+          <div class="mb-4">
+            <h3 class="h5 fw-bold text-uppercase mb-2" style="color: var(--fh-gold);">Teléfonos</h3>
+            <p class="text-white-50 mb-1">Atención Institucional: <strong class="text-white">Diana Katalina Marulanda</strong></p>
+            <p class="fs-5 fw-semibold mb-0">
+              <a href="tel:+573208835919" class="text-white text-decoration-none">
+                <i class="bi bi-telephone-fill me-2" style="color: var(--fh-gold);"></i>320 883 5919
+              </a>
+            </p>
+          </div>
+
+          <div class="mb-4">
+            <h3 class="h5 fw-bold text-uppercase mb-2" style="color: var(--fh-gold);">Ubicación</h3>
+            <p class="text-white mb-1">Cra 2 # 7 - 42 Segundo Piso</p>
+            <p class="text-white-50 mb-2">Puerto Boyacá, Boyacá</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Cra+2+%23+7+-+42+Puerto+Boyaca" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-light rounded-pill px-3">
+              <i class="bi bi-geo-alt-fill me-1"></i> Ver en Google Maps
+            </a>
+          </div>
+
+          <div class="mb-4">
+            <h3 class="h5 fw-bold text-uppercase mb-2" style="color: var(--fh-gold);">Correo Electrónico</h3>
+            <p class="mb-0">
+              <a href="mailto:info.fundehuellaboyaca@gmail.com" class="text-white text-decoration-none">
+                <i class="bi bi-envelope-fill me-2" style="color: var(--fh-gold);"></i>info.fundehuellaboyaca@gmail.com
+              </a>
+            </p>
+          </div>
+
+          <div class="pt-2">
+            <h3 class="h6 fw-bold text-uppercase mb-3 text-white">Síguenos en nuestras redes sociales</h3>
+            <div class="d-flex gap-3">
+              <a href="https://www.facebook.com/Fundehuellapt" target="_blank" rel="noopener noreferrer" class="social-circle-white" aria-label="Facebook">
+                <i class="bi bi-facebook"></i>
+              </a>
+              <a href="https://www.instagram.com/funde_huella/" target="_blank" rel="noopener noreferrer" class="social-circle-white" aria-label="Instagram">
+                <i class="bi bi-instagram"></i>
+              </a>
+              <a href="https://www.tiktok.com/@funde_huellapb?_r=1&_t=ZS-98uLbSGZtP3" target="_blank" rel="noopener noreferrer" class="social-circle-white" aria-label="TikTok">
+                <i class="bi bi-tiktok"></i>
+              </a>
+              <a href="https://wa.me/573208835919" target="_blank" rel="noopener noreferrer" class="social-circle-white" aria-label="WhatsApp">
+                <i class="bi bi-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna Derecha: Formulario de Contacto y PQRS -->
+        <div class="col-lg-7">
+          <h2 class="h4 fw-bold text-uppercase mb-2">Llena tus datos para ponernos en contacto contigo</h2>
+          <p class="text-uppercase fw-semibold mb-4" style="color: var(--fh-gold);">Aquí también puedes realizar tus PQRS</p>
+
+          <!-- Alertas de respuesta PHP -->
+          <?php if (isset($_GET['pqrs']) && $_GET['pqrs'] === 'ok'): ?>
+            <div class="alert alert-success alert-dismissible fade show rounded-3" role="alert">
+              <i class="bi bi-check-circle-fill me-2"></i><strong>¡Solicitud enviada!</strong> Hemos recibido tu mensaje/PQRS correctamente y te responderemos pronto.
+              <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Cerrar"></button>
+            </div>
+          <?php elseif (isset($_GET['pqrs']) && $_GET['pqrs'] === 'error'): ?>
+            <div class="alert alert-danger alert-dismissible fade show rounded-3" role="alert">
+              <i class="bi bi-exclamation-triangle-fill me-2"></i>Por favor verifica que todos los campos obligatorios y tu correo electrónico sean válidos.
+              <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Cerrar"></button>
+            </div>
+          <?php endif; ?>
+
+          <form action="procesar_pqrs.php" method="POST">
+            <!-- Campo oculto anti-spam -->
+            <input type="text" name="website_check" style="display:none;" tabindex="-1" autocomplete="off">
+
+            <div class="row g-3">
+              <div class="col-md-6">
+                <input type="text" name="nombre" class="form-control pqrs-input" placeholder="Nombre completo *" required>
+              </div>
+              <div class="col-md-6">
+                <input type="tel" name="telefono" class="form-control pqrs-input" placeholder="Teléfono / Celular *" required>
+              </div>
+              <div class="col-md-6">
+                <input type="text" name="entidad" class="form-control pqrs-input" placeholder="Institución Educativa / Empresa (Opcional)">
+              </div>
+              <div class="col-md-6">
+                <select name="tipo_pqrs" class="form-select pqrs-input" required>
+                  <option value="Petición" selected>Tipo: Petición / Información</option>
+                  <option value="Queja">Tipo: Queja</option>
+                  <option value="Reclamo">Tipo: Reclamo</option>
+                  <option value="Sugerencia">Tipo: Sugerencia</option>
+                  <option value="Felicitación">Tipo: Felicitación</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <input type="email" name="email" class="form-control pqrs-input" placeholder="Correo electrónico *" required>
+              </div>
+              <div class="col-12">
+                <textarea name="mensaje" rows="4" class="form-control pqrs-input" placeholder="Escribe tu mensaje o detalle de tu PQRS *" required></textarea>
+              </div>
+              <div class="col-12 d-flex flex-wrap justify-content-center justify-content-md-start gap-3 mt-4">
+                <button type="submit" class="btn btn-pqrs-gold">
+                  <i class="bi bi-send-fill me-2"></i>Enviar
+                </button>
+                <a href="#politicas" class="btn btn-outline-light fw-bold text-uppercase px-4 py-2 d-inline-flex align-items-center" style="border-radius: 8px;">
+                  Ver Política PQRS
                 </a>
               </div>
             </div>
-          </div>
-      <?php 
-          }
-        }
-    } else {
-      echo '<div class="col-12"><p class="text-center text-danger">La carpeta de documentos no está disponible.</p></div>';
-    }
-    ?>
-    </div>
-  </div>
-
-  <!-- Sección contacto y ubicación -->
-  <section id="contacto" class="py-5 bg-light">
-      <div class="container my-5">
-        <div class="text-center mb-5">
-          <h2 class="fw-bold text-primary display-5 mb-3 text-dark"> Contacto y Ubicación</h2>
-          <p class="text-secondary lead">Comunícate con nuestros equipo de profesionales, estamos listos para atenderte y escucharte.</p>
+          </form>
         </div>
 
-        <div class="row justify-content-center text-center g-4">
-          <!-- Ubicación GOOGLE MAPS -->
-          <div class="col-md-4">
-            <div class="p-4 bg-white rounded-4 shadow-sm h-100">
-              <h3 class="fw-bold text-dark mb-3">Ubicación</h3>
-              <p class="text-secondary mb-1">Cra 2 # 7 -42 Segundo Piso</p>
-              <p class="text-secondary fw-bold mb-4">Puerto Boyacá, Boyacá</p>
-              <a href="https://www.google.com/maps/search/?api=1&query=Cra+2+%23+7+-+42+Puerto+Boyaca" target="_blank" class="btn btn-outline-primary rounded-pill px-4 mt-auto">Ver en Google Maps</a>
-            </div>
-          </div>
-        <!--Telefono-->
-        <div class="col-md-4">
-          <div class="p-4 bg-white rounded-4 shadow-sm h-100">
-            <h4 class="fw-bold text-dark mb-3">Teléfonos</h4>
-            <p class="text-secondary mb-1">Atención: Diana Katalina Marulanda</p>
-            <p class="text-secondary mb-1">320 883 5919</p>
-            <a href="tel:+573155689338" class="btn btn-outline-primary rounded-pill px-4 mt-auto">Llamar Ahora</a>
-          </div>
-      </div>
-
-      <!-- Correo -->
-      <div class="col-md-4">
-        <div class="p-4 bg-white rounded-4 shadow-sm h-100 d-flex flex-column align-items-center">
-          <h4 class="fw-bold text-dark mb-3">Correo Electrónico</h4>
-          <p class="text-secondary mb-0">info.fundehuellaboyaca@gmail.com</p>
-          
-          <!-- Botón para abrir directo el correo -->
-          <a href="mailto:fundacionhuella@gmail.org" class="btn btn-outline-primary rounded-pill px-4 mt-auto">Escríbenos un correo</a>
-        </div>
       </div>
     </div>
-  </div>
   </section>
 
   <!-- SECCIÓN REDES SOCIALES - FUNDE HUELLA -->
@@ -352,7 +898,7 @@
               <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden social-card bg-light">
                 <div class="card-body p-0 m-0 d-flex justify-content-center w-100">
                   <!-- CÓDIGO DE FACEBOOK CON WIDTH 100% -->
-                  <iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FFundehuellapt%2Fposts%2Fpfbid0beLmHR5cbSBrZAdAA5PKxqj7qFxDz9XkgKqw7iXzctfBBTyLfhwU9HcyFmYnHHKxl&show_text=true&width=auto" width="100%" height="auto" style="border:none;overflow:hidden; min-height: 500px;" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+                  <iframe loading="lazy" src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FFundehuellapt%2Fposts%2Fpfbid0beLmHR5cbSBrZAdAA5PKxqj7qFxDz9XkgKqw7iXzctfBBTyLfhwU9HcyFmYnHHKxl&show_text=true&width=auto" width="100%" height="auto" style="border:none;overflow:hidden; min-height: 500px;" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
                 </div>
               </div>
             </div>
@@ -417,20 +963,6 @@
           <p><a href="#documentos" class="text-white text-decoration-none">Documentos</a></p>
           <p><a href="#contacto" class="text-white text-decoration-none">Contacto</a></p>
           <p><a href="#comunidad-social" class="text-white text-decoration-none">Redes Sociales</a></p>
-        </div>
-
-        <!-- Parte 3 Redes Sociales -->
-        <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
-          <h5 class="text-uppercase mb-4 fw-bold text-primary">Síguenos</h5>
-          <p class="text-secondary">Descubre más de nuestra labor diaria en nuestras redes:</p>
-                    
-          <!-- Botones de Redes -->
-          <div class="d-flex justify-content-center justify-content-md-start gap-3 mt-4">
-            <!-- Actualizar cada 3 meses los enlaces -->
-            <a href="https://www.facebook.com/Fundehuellapt" class="btn btn-outline-light btn-floating"><i class="bi bi-facebook fs-5"></i></a>
-            <a href="https://www.instagram.com/funde_huella/" class="btn btn-outline-light btn-floating"><i class="bi bi-instagram fs-5"></i></a>
-            <a href="https://www.tiktok.com/@funde_huellapb?_r=1&_t=ZS-98uLbSGZtP3" class="btn btn-outline-light btn-floating"><i class="bi bi-tiktok fs-5"></i></a>
-          </div>
         </div>
       </div>
     </div>
