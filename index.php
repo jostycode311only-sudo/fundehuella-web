@@ -1,3 +1,12 @@
+<?php
+declare(strict_types=1);
+
+require_once __DIR__ . '/portal/auth.php';
+
+$flashPqrs = $_SESSION['flash_pqrs'] ?? null;
+$oldPqrs   = $_SESSION['old_pqrs'] ?? [];
+unset($_SESSION['flash_pqrs'], $_SESSION['old_pqrs']);
+?>
 <!DOCTYPE html>
 <html lang="es">
   <head>
@@ -257,7 +266,17 @@
                 <i class="bi bi-bullseye text-primary me-2"></i>Nuestra Misión
               </h3>
               <p class="card-text text-secondary fs-5 mb-0">
-                Promover el desarrollo social de nuestro país por medio de acciones y programas que propicien el mejoramiento de la calidad de vida de las personas más vulnerables, a través de la administración de recursos privados y públicos nacionales e internacionales con quienes trabajamos en alianza.
+                En la FUNDACIÓN HUELLA PARA EL FUTURO (FUNDEHUELLA) trabajamos por el bienestar 
+integral de las poblaciones más vulnerables de Puerto Boyacá, de su región de influencia y de los 
+municipios y regiones del país donde ejecutamos nuestros programas, proyectos y eventos, entre 
+ellos Puerto Triunfo, Puerto Berrío, Duitama y Santa Helena del Opón, con especial atención a las 
+personas mayores, mediante la gestión comunitaria, la promoción de la participación social y la 
+ejecución de programas, proyectos y alianzas que mejoren de manera real y sostenible su calidad 
+de vida, entre ellos el Programa de Alimentación Escolar (PAE) dirigido a niños, niñas y 
+adolescentes, y el cuidado integral de las personas mayores en casa hogar, hogares de paso, centros 
+vida y demás programas de atención y envejecimiento activo, así como la ejecución de eventos 
+comunitarios, culturales y recreativos de participación masiva. Lo hacemos con un equipo humano 
+comprometido, cercano y respetuoso de la dignidad de quienes atendemos. 
               </p>
             </div>
           </div>
@@ -270,7 +289,11 @@
                 <i class="bi bi-eye-fill text-primary me-2"></i>Nuestra Visión
               </h3>
               <p class="card-text text-secondary fs-5 mb-0">
-                Posicionarnos como una organización líder en el desarrollo de programas y proyectos innovadores y en la promoción de procesos sostenibles con impacto positivo en la comunidad en los que el individuo sea agente de su propio desarrollo y el cambio social que requiere nuestro país.
+                Para el año 2030, FUNDEHUELLA se proyecta como una organización de referencia en la gestión social y comunitaria del departamento de Boyacá y de las regiones del país donde opera, 
+                reconocida por la calidad y calidez de sus programas de atención a la población vulnerable, en especial a las personas mayores, por la excelencia y seguridad con que opera el Programa de Alimentación Escolar (PAE), por la seguridad y calidad con que ejecuta sus programas para 
+                personas mayores y los eventos de participación masiva a su cargo, por la solidez de su gobierno 
+                corporativo y su transparencia en el manejo de los recursos que administra, y por su capacidad de 
+                articular alianzas públicas, privadas y de cooperación que amplíen su impacto social.
               </p>
             </div>
           </div>
@@ -810,52 +833,80 @@
           <p class="text-uppercase fw-semibold mb-4" style="color: var(--fh-gold);">Aquí también puedes realizar tus PQRS</p>
 
           <!-- Alertas de respuesta PHP -->
-          <?php if (isset($_GET['pqrs']) && $_GET['pqrs'] === 'ok'): ?>
-            <div class="alert alert-success alert-dismissible fade show rounded-3" role="alert">
-              <i class="bi bi-check-circle-fill me-2"></i><strong>¡Solicitud enviada!</strong> Hemos recibido tu mensaje/PQRS correctamente y te responderemos pronto.
-              <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Cerrar"></button>
-            </div>
-          <?php elseif (isset($_GET['pqrs']) && $_GET['pqrs'] === 'error'): ?>
-            <div class="alert alert-danger alert-dismissible fade show rounded-3" role="alert">
-              <i class="bi bi-exclamation-triangle-fill me-2"></i>Por favor verifica que todos los campos obligatorios y tu correo electrónico sean válidos.
+          <!-- Alerta de confirmación / error con número de radicado -->
+          <?php if ($flashPqrs !== null): ?>
+            <div class="alert alert-<?= e($flashPqrs['tipo']) ?> alert-dismissible fade show rounded-3" role="alert">
+              <i class="bi <?= $flashPqrs['tipo'] === 'success' ? 'bi-check-circle-fill' : 'bi-exclamation-triangle-fill' ?> me-2"></i>
+              <?= e($flashPqrs['texto']) ?>
+              <?php if (!empty($flashPqrs['radicado'])): ?>
+                <div class="mt-2 p-2 bg-white bg-opacity-75 rounded-2 text-dark d-inline-block px-3">
+                  Radicado: <strong class="user-select-all"><?= e($flashPqrs['radicado']) ?></strong>
+                </div>
+              <?php endif; ?>
               <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Cerrar"></button>
             </div>
           <?php endif; ?>
 
           <form action="procesar_pqrs.php" method="POST">
+            <?= csrf_field() ?>
             <!-- Campo oculto anti-spam -->
             <input type="text" name="website_check" style="display:none;" tabindex="-1" autocomplete="off">
 
             <div class="row g-3">
               <div class="col-md-6">
-                <input type="text" name="nombre" class="form-control pqrs-input" placeholder="Nombre completo *" required>
+                <input type="text" name="nombre" class="form-control pqrs-input"
+                       value="<?= e($oldPqrs['nombre'] ?? '') ?>" maxlength="120"
+                       placeholder="Nombre completo *" required>
               </div>
               <div class="col-md-6">
-                <input type="tel" name="telefono" class="form-control pqrs-input" placeholder="Teléfono / Celular *" required>
+                <input type="tel" name="telefono" class="form-control pqrs-input"
+                       value="<?= e($oldPqrs['telefono'] ?? '') ?>" maxlength="25"
+                       placeholder="Teléfono / Celular *" required>
               </div>
               <div class="col-md-6">
-                <input type="text" name="entidad" class="form-control pqrs-input" placeholder="Institución Educativa / Empresa (Opcional)">
+                <input type="text" name="entidad" class="form-control pqrs-input"
+                       value="<?= e($oldPqrs['entidad'] ?? '') ?>" maxlength="120"
+                       placeholder="Institución Educativa / Empresa (Opcional)">
               </div>
               <div class="col-md-6">
+                <?php $tipoSel = (string) ($oldPqrs['tipo_pqrs'] ?? 'Petición'); ?>
                 <select name="tipo_pqrs" class="form-select pqrs-input" required>
-                  <option value="Petición" selected>Tipo: Petición / Información</option>
-                  <option value="Queja">Tipo: Queja</option>
-                  <option value="Reclamo">Tipo: Reclamo</option>
-                  <option value="Sugerencia">Tipo: Sugerencia</option>
-                  <option value="Felicitación">Tipo: Felicitación</option>
+                  <option value="Petición" <?= $tipoSel === 'Petición' ? 'selected' : '' ?>>Tipo: Petición / Información</option>
+                  <option value="Queja" <?= $tipoSel === 'Queja' ? 'selected' : '' ?>>Tipo: Queja</option>
+                  <option value="Reclamo" <?= $tipoSel === 'Reclamo' ? 'selected' : '' ?>>Tipo: Reclamo</option>
+                  <option value="Sugerencia" <?= $tipoSel === 'Sugerencia' ? 'selected' : '' ?>>Tipo: Sugerencia</option>
+                  <option value="Felicitación" <?= $tipoSel === 'Felicitación' ? 'selected' : '' ?>>Tipo: Felicitación</option>
                 </select>
               </div>
               <div class="col-12">
-                <input type="email" name="email" class="form-control pqrs-input" placeholder="Correo electrónico *" required>
+                <input type="email" name="email" class="form-control pqrs-input"
+                       value="<?= e($oldPqrs['email'] ?? '') ?>" maxlength="150"
+                       placeholder="Correo electrónico *" required>
               </div>
               <div class="col-12">
-                <textarea name="mensaje" rows="4" class="form-control pqrs-input" placeholder="Escribe tu mensaje o detalle de tu PQRS *" required></textarea>
+                <textarea name="mensaje" rows="4" maxlength="3000" class="form-control pqrs-input"
+                          placeholder="Escribe tu mensaje o detalle de tu PQRS *" required><?= e($oldPqrs['mensaje'] ?? '') ?></textarea>
+              </div>
+              <div class="col-12">
+                <div class="form-check p-3 rounded-3" style="background-color: rgba(255, 255, 255, 0.1);">
+                  <input class="form-check-input ms-0 me-2" type="checkbox" value="1" id="aceptaDatosPqrs" name="acepta_datos"
+                         <?= !empty($oldPqrs['acepta_datos']) ? 'checked' : '' ?> required>
+                  <label class="form-check-label small text-white-50" for="aceptaDatosPqrs">
+                    Autorizo a <strong class="text-white">Fundación Huella Para El Futuro</strong> el tratamiento de mis datos personales para gestionar esta solicitud conforme a la
+                    <a href="#" data-bs-toggle="modal" data-bs-target="#modalDatosPqrs" class="fw-semibold text-decoration-underline" style="color: var(--fh-gold);">
+                      Ley 1581 de 2012
+                    </a>.
+                  </label>
+                </div>
               </div>
               <div class="col-12 d-flex flex-wrap justify-content-center justify-content-md-start gap-3 mt-4">
                 <button type="submit" class="btn btn-pqrs-gold">
                   <i class="bi bi-send-fill me-2"></i>Enviar
                 </button>
-                <a href="#politicas" class="btn btn-outline-light fw-bold text-uppercase px-4 py-2 d-inline-flex align-items-center" style="border-radius: 8px;">
+                <a href="consultar_pqrs.php" class="btn btn-outline-light fw-bold text-uppercase px-4 py-2 d-inline-flex align-items-center" style="border-radius: 8px;">
+                  <i class="bi bi-search me-2"></i>Consultar radicado
+                </a>
+                <a href="#politicas" class="btn btn-link text-white-50 text-decoration-none fw-semibold px-2 d-inline-flex align-items-center">
                   Ver Política PQRS
                 </a>
               </div>
@@ -981,5 +1032,23 @@
 
   <!-- ZONA DE SCRIPTS PERSONALIZADOS -->
   <!-- <script src="js/main.js"></script> -->
+   <!-- Modal Autorización de Datos PQRS -->
+  <div class="modal fade" id="modalDatosPqrs" tabindex="-1" aria-labelledby="modalDatosPqrsLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 border-0 text-dark">
+        <div class="modal-header">
+          <h2 class="modal-title h6 fw-bold" id="modalDatosPqrsLabel">Tratamiento de Datos — PQRS (Ley 1581 de 2012)</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body small text-secondary">
+          <p>Los datos suministrados en este formulario (nombre, teléfono, entidad opcional, correo y descripción de la solicitud) serán tratados por <strong>Fundación Huella Para El Futuro</strong> exclusivamente para radicar, verificar y responder tu Petición, Queja, Reclamo, Sugerencia o Felicitación.</p>
+          <p class="mb-0">Puedes solicitar actualización o supresión de tus datos escribiendo a <strong>info.fundehuellaboyaca@gmail.com</strong>.</p>
+        </div>
+        <div class="modal-footer border-0">
+          <button type="button" class="btn btn-sm btn-dark rounded-pill px-4" data-bs-dismiss="modal">Entendido</button>
+        </div>
+      </div>
+    </div>
+  </div>
 </body>
 </html>     

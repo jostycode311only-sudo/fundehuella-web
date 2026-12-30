@@ -178,7 +178,7 @@ $renderTarjeta = static function (array $doc) use ($categoriasLabel, $badgeAcces
   <header class="portal-header py-3 mb-4">
     <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
       <a href="../index.php" class="d-inline-flex align-items-center bg-white px-3 py-1 rounded-3 text-decoration-none">
-        <img src="../img/icon_resultado.webp" alt="Logo Funde Huella" style="height: 38px; width: auto;">
+        <img src="../img/newlogofundehuella.jpg" alt="Logo Funde Huella" style="height: 48px; width: auto;">
       </a>
       <div class="d-flex flex-wrap align-items-center gap-2">
         <?php if ($usuario !== null): ?>

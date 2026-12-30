@@ -128,7 +128,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   <header class="portal-header py-3">
     <div class="container d-flex justify-content-between align-items-center">
       <a href="../index.php" class="d-inline-flex align-items-center bg-white px-3 py-1 rounded-3 text-decoration-none">
-        <img src="../img/iconfunde.png" alt="Logo Funde Huella" style="height: 38px; width: auto;">
+        <img src="../img/newlogofundehuella.jpg" alt="Logo Funde Huella" style="height: 48px; width: auto;">
       </a>
       <a href="../index.php" class="btn btn-sm btn-warning rounded-pill px-3 fw-semibold text-dark">Volver a la web</a>
     </div>

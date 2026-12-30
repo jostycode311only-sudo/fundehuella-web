@@ -416,7 +416,7 @@ $linkCsv = $linkVista($vista) . '&exportar=csv';
     <div class="container-fluid px-lg-5 d-flex flex-wrap justify-content-between align-items-center gap-2">
       <div class="d-flex align-items-center gap-3">
         <a href="../../index.php" class="d-inline-flex align-items-center bg-white px-3 py-1 rounded-3 text-decoration-none">
-          <img src="../../img/icon_resultado.webp" alt="Logo Funde Huella" style="height: 36px; width: auto;">
+          <img src="../../img/newlogofundehuella.jpg" alt="Logo Funde Huella" style="height: 36px; width: auto;">
         </a>
         <div class="text-white d-none d-sm-block">
           <div class="fw-bold small lh-1">Auditoría Documental</div>
@@ -435,6 +435,9 @@ $linkCsv = $linkVista($vista) . '&exportar=csv';
         </a>
         <a href="../mi_cuenta.php" class="btn btn-sm btn-outline-light rounded-pill px-3">
           <i class="bi bi-person-circle me-1"></i>Mi cuenta
+        </a>
+        <a href="pqrs.php" class="btn btn-sm btn-outline-light rounded-pill px-3">
+          <i class="bi bi-chat-left-text-fill me-1"></i>PQRS
         </a>
         <form method="POST" action="../logout.php" class="m-0">
           <?= csrf_field() ?>

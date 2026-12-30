@@ -277,7 +277,7 @@ $estadosBadge = [
     <div class="container-fluid px-lg-5 d-flex flex-wrap justify-content-between align-items-center gap-2">
       <div class="d-flex align-items-center gap-3">
         <a href="../../index.php" class="d-inline-flex align-items-center bg-white px-3 py-1 rounded-3 text-decoration-none">
-          <img src="../../img/icon_resultado.webp" alt="Logo Funde Huella" style="height: 36px; width: auto;">
+          <img src="../../img/newlogofundehuella.jpg" alt="Logo Funde Huella" style="height: 48px; width: auto;">
         </a>
         <div class="d-flex flex-wrap gap-2">
           <a href="usuarios.php" class="btn btn-sm btn-warning rounded-pill px-3 fw-semibold text-dark">
@@ -288,6 +288,9 @@ $estadosBadge = [
           </a>
           <a href="../documentos.php" class="btn btn-sm btn-outline-light rounded-pill px-3">
             <i class="bi bi-file-earmark-pdf-fill me-1"></i>Documentos
+          </a>
+          <a href="pqrs.php" class="btn btn-sm btn-outline-light rounded-pill px-3">
+            <i class="bi bi-chat-left-text-fill me-1"></i>PQRS
           </a>
         </div>
       </div>
